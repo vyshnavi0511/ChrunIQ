@@ -18,14 +18,12 @@ not causal conclusions, and its test results do not guarantee future performance
 
 ## Features
 
-- Six-page dashboard: Overview, Churn Prediction, Model Analytics, Explainable AI,
-  Customer Segments, and Batch Prediction.
-- Individual and CSV batch prediction through FastAPI; Streamlit does not load or
-  run the model itself.
-- Model comparison, saved evaluation plots, threshold analysis, and saved SHAP
-  explanations.
-- Saved K-Means profiles and visualizations, with limits clearly described.
-- Feature/category validation, row-level batch errors, and downloadable results.
+- **Churn Prediction:** Predict customer churn using a trained Gradient Boosting model.
+- **Batch Prediction:** Upload customer data and generate churn predictions for multiple customers.
+- **Customer Segmentation:** Group customers into three segments using K-Means clustering.
+- **Model Explainability:** Use SHAP to understand which features influence churn predictions.
+- **Interactive Dashboard:** Explore churn statistics, customer risk, model performance and segmentation insights.
+- **REST API:** FastAPI backend provides prediction endpoints and model information.
 
 ## Dataset
 
