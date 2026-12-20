@@ -1,0 +1,47 @@
+transformed_feature,source_feature,mean_absolute_shap_raw_output,mean_signed_shap_raw_output
+Contract = Month-to-month,Contract,0.5833250029950631,-0.0115937099826103
+tenure,tenure,0.34561243555057314,-0.05104102314949502
+InternetService = Fiber optic,InternetService,0.23226188590981042,0.010148444866761561
+OnlineSecurity = No,OnlineSecurity,0.22364681285429738,-0.01568224654328078
+TotalCharges,TotalCharges,0.20401944255836776,0.007715175994620648
+TechSupport = No,TechSupport,0.1667003062986209,0.01107834711346776
+Contract = Two year,Contract,0.1441600660550967,0.006556379813961686
+MonthlyCharges,MonthlyCharges,0.1373736037158128,-0.0027779486515279892
+MultipleLines = No,MultipleLines,0.13668454374613237,0.0032765717526525248
+PaymentMethod = Electronic check,PaymentMethod,0.12633806219578259,0.017304138397746725
+PaperlessBilling = Yes,PaperlessBilling,0.08736983074879268,0.02136328171906993
+StreamingTV = Yes,StreamingTV,0.06841123325353488,-0.010456353513989606
+OnlineBackup = No,OnlineBackup,0.062315146814230844,0.0004137972124479713
+StreamingMovies = Yes,StreamingMovies,0.06229454895922914,0.001505499669648708
+SeniorCitizen,SeniorCitizen,0.032664017955241716,0.004613109035464003
+PaymentMethod = Mailed check,PaymentMethod,0.02052165884902701,0.0044340336153470055
+Dependents = No,Dependents,0.019864776366986348,0.000542186592109502
+TechSupport = Yes,TechSupport,0.01979122980915009,0.004745190544202923
+PaperlessBilling = No,PaperlessBilling,0.019548490179535,0.005261642360119147
+Contract = One year,Contract,0.01927817702844738,0.0038791740702837675
+gender = Male,gender,0.012538609832823283,0.0012385468569025401
+Dependents = Yes,Dependents,0.01133095225265248,0.000891433234792203
+PaymentMethod = Credit card (automatic),PaymentMethod,0.009628823110349483,-0.0024722991294041266
+gender = Female,gender,0.00736170833993702,-0.002608372716121378
+StreamingTV = No,StreamingTV,0.006765215611048043,-0.001237077615968881
+DeviceProtection = Yes,DeviceProtection,0.005905173225402839,-0.00014370625972747817
+PaymentMethod = Bank transfer (automatic),PaymentMethod,0.005697187934964879,-0.0004891611407697199
+OnlineSecurity = Yes,OnlineSecurity,0.005167203334569932,-0.00014147084802389152
+Partner = No,Partner,0.004024827782809734,0.0013926301017403587
+InternetService = DSL,InternetService,0.003944334100037805,0.0004850470690429221
+MultipleLines = No phone service,MultipleLines,0.0011801097238063802,-0.0010669485139846795
+Partner = Yes,Partner,0.0010546992546319966,0.00038097099632024707
+OnlineBackup = Yes,OnlineBackup,0.0009948395335674285,0.00025677130818367073
+DeviceProtection = No,DeviceProtection,0.0009053310513496379,-0.0009053310513496379
+PhoneService = Yes,PhoneService,0.0,0.0
+PhoneService = No,PhoneService,0.0,0.0
+TotalCharges (missing),TotalCharges,0.0,0.0
+MultipleLines = Yes,MultipleLines,0.0,0.0
+TechSupport = No internet service,TechSupport,0.0,0.0
+DeviceProtection = No internet service,DeviceProtection,0.0,0.0
+OnlineBackup = No internet service,OnlineBackup,0.0,0.0
+OnlineSecurity = No internet service,OnlineSecurity,0.0,0.0
+InternetService = No,InternetService,0.0,0.0
+StreamingMovies = No,StreamingMovies,0.0,0.0
+StreamingTV = No internet service,StreamingTV,0.0,0.0
+StreamingMovies = No internet service,StreamingMovies,0.0,0.0

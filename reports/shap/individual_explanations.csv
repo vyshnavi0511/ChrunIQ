@@ -1,0 +1,58 @@
+test_row_index,actual_churn_label,predicted_churn_probability,predicted_churn_label_default_threshold_0_5,feature,feature_value,shap_value_raw_output,contribution_direction
+6522,No,0.20045141400952704,No,gender,Female,0.0027521415892988446,toward higher model output
+6522,No,0.20045141400952704,No,SeniorCitizen,0,-0.022793312289286403,toward lower model output
+6522,No,0.20045141400952704,No,Partner,Yes,-0.0006283475272357464,toward lower model output
+6522,No,0.20045141400952704,No,Dependents,No,0.02334303988609463,toward higher model output
+6522,No,0.20045141400952704,No,tenure,43,-0.1805034366925247,toward lower model output
+6522,No,0.20045141400952704,No,PhoneService,No,0.0,no contribution
+6522,No,0.20045141400952704,No,MultipleLines,No phone service,0.10436534785898402,toward higher model output
+6522,No,0.20045141400952704,No,InternetService,DSL,-0.28364387759938836,toward lower model output
+6522,No,0.20045141400952704,No,OnlineSecurity,Yes,-0.16588178407400847,toward lower model output
+6522,No,0.20045141400952704,No,OnlineBackup,No,0.05621054876595736,toward higher model output
+6522,No,0.20045141400952704,No,DeviceProtection,No,-0.00313309483230114,toward lower model output
+6522,No,0.20045141400952704,No,TechSupport,Yes,-0.1850397563679144,toward lower model output
+6522,No,0.20045141400952704,No,StreamingTV,No,-0.0708494302118197,toward lower model output
+6522,No,0.20045141400952704,No,StreamingMovies,No,-0.041847605481743815,toward lower model output
+6522,No,0.20045141400952704,No,Contract,Month-to-month,0.4752402787469327,toward higher model output
+6522,No,0.20045141400952704,No,PaperlessBilling,No,-0.08598967350553721,toward lower model output
+6522,No,0.20045141400952704,No,PaymentMethod,Bank transfer (automatic),-0.08825997022446246,toward lower model output
+6522,No,0.20045141400952704,No,MonthlyCharges,34.0,-0.047139737848192455,toward lower model output
+6522,No,0.20045141400952704,No,TotalCharges,1505.35,-0.2107726305280812,toward lower model output
+3664,No,0.49997004961614794,No,gender,Male,-0.020293930089101193,toward lower model output
+3664,No,0.49997004961614794,No,SeniorCitizen,0,-0.019809947996400297,toward lower model output
+3664,No,0.49997004961614794,No,Partner,No,0.00437401119619608,toward higher model output
+3664,No,0.49997004961614794,No,Dependents,No,0.01739244384225458,toward higher model output
+3664,No,0.49997004961614794,No,tenure,4,0.4260980875766836,toward higher model output
+3664,No,0.49997004961614794,No,PhoneService,Yes,0.0,no contribution
+3664,No,0.49997004961614794,No,MultipleLines,No,-0.142734240218997,toward lower model output
+3664,No,0.49997004961614794,No,InternetService,DSL,-0.25229373660869897,toward lower model output
+3664,No,0.49997004961614794,No,OnlineSecurity,No,0.27718062451574954,toward higher model output
+3664,No,0.49997004961614794,No,OnlineBackup,No,0.06423594201914966,toward higher model output
+3664,No,0.49997004961614794,No,DeviceProtection,No,-0.014913684511557222,toward lower model output
+3664,No,0.49997004961614794,No,TechSupport,Yes,-0.193918638699688,toward lower model output
+3664,No,0.49997004961614794,No,StreamingTV,No,-0.08140870275441557,toward lower model output
+3664,No,0.49997004961614794,No,StreamingMovies,No,-0.027737739190924912,toward lower model output
+3664,No,0.49997004961614794,No,Contract,Month-to-month,0.5292190672084689,toward higher model output
+3664,No,0.49997004961614794,No,PaperlessBilling,Yes,0.10400737358024344,toward higher model output
+3664,No,0.49997004961614794,No,PaymentMethod,Mailed check,-0.09632163350470364,toward lower model output
+3664,No,0.49997004961614794,No,MonthlyCharges,50.8,-0.10960158079862595,toward lower model output
+3664,No,0.49997004961614794,No,TotalCharges,202.3,0.19531060229288413,toward higher model output
+6304,Yes,0.7998823451951292,Yes,gender,Female,0.00978895523585379,toward higher model output
+6304,Yes,0.7998823451951292,Yes,SeniorCitizen,0,-0.01002572309691459,toward lower model output
+6304,Yes,0.7998823451951292,Yes,Partner,No,0.00437401119619608,toward higher model output
+6304,Yes,0.7998823451951292,Yes,Dependents,No,0.011348739138338716,toward higher model output
+6304,Yes,0.7998823451951292,Yes,tenure,9,0.3263617220940068,toward higher model output
+6304,Yes,0.7998823451951292,Yes,PhoneService,Yes,0.0,no contribution
+6304,Yes,0.7998823451951292,Yes,MultipleLines,No,-0.12724703587125985,toward lower model output
+6304,Yes,0.7998823451951292,Yes,InternetService,Fiber optic,0.40147057149093596,toward higher model output
+6304,Yes,0.7998823451951292,Yes,OnlineSecurity,No,0.23972310753539203,toward higher model output
+6304,Yes,0.7998823451951292,Yes,OnlineBackup,No,0.05212702608667314,toward higher model output
+6304,Yes,0.7998823451951292,Yes,DeviceProtection,No,-0.007063829684630036,toward lower model output
+6304,Yes,0.7998823451951292,Yes,TechSupport,No,0.17389952909201384,toward higher model output
+6304,Yes,0.7998823451951292,Yes,StreamingTV,Yes,0.0847899984777905,toward higher model output
+6304,Yes,0.7998823451951292,Yes,StreamingMovies,No,-0.03422067915787921,toward lower model output
+6304,Yes,0.7998823451951292,Yes,Contract,Month-to-month,0.6676981269940735,toward higher model output
+6304,Yes,0.7998823451951292,Yes,PaperlessBilling,Yes,0.16541424937546254,toward higher model output
+6304,Yes,0.7998823451951292,Yes,PaymentMethod,Bank transfer (automatic),-0.0744659296842292,toward lower model output
+6304,Yes,0.7998823451951292,Yes,MonthlyCharges,77.65,-0.018071147785522042,toward lower model output
+6304,Yes,0.7998823451951292,Yes,TotalCharges,714.15,0.17856160685885697,toward higher model output

@@ -1,0 +1,279 @@
+{
+  "created_at_utc": "2026-11-30T13:41:01.731995+00:00",
+  "dataset": "data\\raw\\Telco-Customer-Churn.csv",
+  "target": "Churn",
+  "excluded_feature": "customerID",
+  "split": {
+    "strategy": "stratified train/test split from preprocessing.prepare_dataset",
+    "test_size": 0.2,
+    "random_state": 42,
+    "training_rows": 5634,
+    "testing_rows_reserved_for_future_evaluation": 1409,
+    "training_features_before_transformation": 19,
+    "training_class_counts": {
+      "No": 4139,
+      "Yes": 1495
+    }
+  },
+  "cross_validation": {
+    "strategy": "StratifiedKFold",
+    "folds": 5,
+    "shuffle": true,
+    "random_state": 42,
+    "scoring": [
+      "accuracy",
+      "f1 (positive class: Yes)"
+    ],
+    "test_split_used_for_training_or_model_selection": false,
+    "preprocessing_fitted_within_each_training_fold": true
+  },
+  "preprocessing": {
+    "reused_from": "src.preprocessing.prepare_dataset",
+    "fitted_on_full_training_split_for_final_models": true,
+    "fitted_on_training_fold_only_during_cross_validation": true,
+    "steps": [
+      "numeric median imputation with missingness indicators",
+      "numeric standard scaling",
+      "categorical most-frequent imputation",
+      "categorical one-hot encoding with unknown values ignored"
+    ]
+  },
+  "scikit_learn_version": "1.9.1",
+  "models": {
+    "logistic_regression": {
+      "estimator": "LogisticRegression",
+      "configuration": {
+        "C": 1.0,
+        "class_weight": "balanced",
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": 0.0,
+        "max_iter": 2000,
+        "n_jobs": null,
+        "penalty": "deprecated",
+        "random_state": 42,
+        "solver": "lbfgs",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "imbalance_handling": "class_weight=balanced",
+      "cross_validation": {
+        "fold_scores": [
+          {
+            "fold": 1,
+            "accuracy": 0.7675244010647737,
+            "f1": 0.6534391534391535
+          },
+          {
+            "fold": 2,
+            "accuracy": 0.7267080745341615,
+            "f1": 0.5925925925925926
+          },
+          {
+            "fold": 3,
+            "accuracy": 0.7364685004436557,
+            "f1": 0.6167741935483871
+          },
+          {
+            "fold": 4,
+            "accuracy": 0.7551020408163265,
+            "f1": 0.649746192893401
+          },
+          {
+            "fold": 5,
+            "accuracy": 0.7584369449378331,
+            "f1": 0.6314363143631436
+          }
+        ],
+        "mean_accuracy": 0.7488479923593501,
+        "std_accuracy": 0.01498864341548942,
+        "mean_f1": 0.6287976893673355,
+        "std_f1": 0.02239811321352559
+      },
+      "artifact": "models\\logistic_regression.joblib",
+      "preprocessing_included": true,
+      "warnings": []
+    },
+    "decision_tree": {
+      "estimator": "DecisionTreeClassifier",
+      "configuration": {
+        "ccp_alpha": 0.0,
+        "class_weight": "balanced",
+        "criterion": "gini",
+        "max_depth": 8,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 5,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "random_state": 42,
+        "splitter": "best"
+      },
+      "imbalance_handling": "class_weight=balanced",
+      "cross_validation": {
+        "fold_scores": [
+          {
+            "fold": 1,
+            "accuracy": 0.7009760425909495,
+            "f1": 0.5813664596273292
+          },
+          {
+            "fold": 2,
+            "accuracy": 0.6974267968056788,
+            "f1": 0.5565669700910273
+          },
+          {
+            "fold": 3,
+            "accuracy": 0.7151730257320319,
+            "f1": 0.5770750988142292
+          },
+          {
+            "fold": 4,
+            "accuracy": 0.7346938775510204,
+            "f1": 0.6039735099337749
+          },
+          {
+            "fold": 5,
+            "accuracy": 0.7380106571936057,
+            "f1": 0.607190412782956
+          }
+        ],
+        "mean_accuracy": 0.7172560799746572,
+        "std_accuracy": 0.01671770596128361,
+        "mean_f1": 0.5852344902498634,
+        "std_f1": 0.018636402198639216
+      },
+      "artifact": "models\\decision_tree.joblib",
+      "preprocessing_included": true,
+      "warnings": []
+    },
+    "random_forest": {
+      "estimator": "RandomForestClassifier",
+      "configuration": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": "balanced_subsample",
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 2,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 200,
+        "n_jobs": 1,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "imbalance_handling": "class_weight=balanced_subsample",
+      "cross_validation": {
+        "fold_scores": [
+          {
+            "fold": 1,
+            "accuracy": 0.7897071872227152,
+            "f1": 0.6279434850863422
+          },
+          {
+            "fold": 2,
+            "accuracy": 0.7666370896184561,
+            "f1": 0.5737439222042139
+          },
+          {
+            "fold": 3,
+            "accuracy": 0.7968056787932565,
+            "f1": 0.6347687400318979
+          },
+          {
+            "fold": 4,
+            "accuracy": 0.7897071872227152,
+            "f1": 0.6267716535433071
+          },
+          {
+            "fold": 5,
+            "accuracy": 0.8028419182948491,
+            "f1": 0.6348684210526315
+          }
+        ],
+        "mean_accuracy": 0.7891398122303983,
+        "std_accuracy": 0.01227623374227481,
+        "mean_f1": 0.6196192443836785,
+        "std_f1": 0.023182060877362305
+      },
+      "artifact": "models\\random_forest.joblib",
+      "preprocessing_included": true,
+      "warnings": []
+    },
+    "gradient_boosting": {
+      "estimator": "GradientBoostingClassifier",
+      "configuration": {
+        "ccp_alpha": 0.0,
+        "criterion": "deprecated",
+        "init": null,
+        "learning_rate": 0.1,
+        "loss": "log_loss",
+        "max_depth": 3,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "n_estimators": 100,
+        "n_iter_no_change": null,
+        "random_state": 42,
+        "subsample": 1.0,
+        "tol": 0.0001,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "imbalance_handling": "balanced sample_weight computed from each fit's training labels",
+      "cross_validation": {
+        "fold_scores": [
+          {
+            "fold": 1,
+            "accuracy": 0.7533274179236912,
+            "f1": 0.6342105263157894
+          },
+          {
+            "fold": 2,
+            "accuracy": 0.735581188997338,
+            "f1": 0.6026666666666667
+          },
+          {
+            "fold": 3,
+            "accuracy": 0.743566992014197,
+            "f1": 0.6222222222222222
+          },
+          {
+            "fold": 4,
+            "accuracy": 0.7657497781721384,
+            "f1": 0.649867374005305
+          },
+          {
+            "fold": 5,
+            "accuracy": 0.7735346358792184,
+            "f1": 0.6502057613168725
+          }
+        ],
+        "mean_accuracy": 0.7543520025973166,
+        "std_accuracy": 0.013911091818534616,
+        "mean_f1": 0.6318345101053711,
+        "std_f1": 0.01795266929320041
+      },
+      "artifact": "models\\gradient_boosting.joblib",
+      "preprocessing_included": true,
+      "warnings": []
+    }
+  },
+  "note": "Cross-validation scores summarize training data for baseline comparison. The held-out test split was not used for fitting, tuning, or model selection. This is model training, not final evaluation."
+}

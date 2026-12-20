@@ -1,0 +1,124 @@
+{
+  "created_at_utc": "2026-11-30T13:57:30.341350+00:00",
+  "model": "gradient_boosting",
+  "estimator": "GradientBoostingClassifier",
+  "artifact": "models\\gradient_boosting.joblib",
+  "shap_version": "0.54.1",
+  "explainer": "TreeExplainer on fitted GradientBoostingClassifier with interventional background data",
+  "explained_output": "raw model output (log-odds); SHAP contributions are not probabilities",
+  "probability_method": "predict_proba",
+  "sample": {
+    "test_rows": 1409,
+    "background_training_rows": 100,
+    "global_test_explanation_rows": 250,
+    "individual_test_customers": [
+      {
+        "test_row_index": 6522,
+        "actual_churn_label": "No",
+        "predicted_churn_probability": 0.20045141400952704,
+        "predicted_churn_label_default_threshold_0_5": "No",
+        "base_value_raw_output": -0.6589041167228012,
+        "explained_raw_output": -1.3834754170580297,
+        "waterfall_plot": "reports\\figures\\shap\\shap_waterfall_customer_1.png"
+      },
+      {
+        "test_row_index": 3664,
+        "actual_churn_label": "No",
+        "predicted_churn_probability": 0.49997004961614794,
+        "predicted_churn_label_default_threshold_0_5": "No",
+        "base_value_raw_output": -0.6589041167228012,
+        "explained_raw_output": -0.00011979886428414854,
+        "waterfall_plot": "reports\\figures\\shap\\shap_waterfall_customer_2.png"
+      },
+      {
+        "test_row_index": 6304,
+        "actual_churn_label": "Yes",
+        "predicted_churn_probability": 0.7998823451951292,
+        "predicted_churn_label_default_threshold_0_5": "Yes",
+        "base_value_raw_output": -0.6589041167228012,
+        "explained_raw_output": 1.3855591815723578,
+        "waterfall_plot": "reports\\figures\\shap\\shap_waterfall_customer_3.png"
+      }
+    ],
+    "random_state": 42
+  },
+  "feature_mapping": {
+    "transformed_feature_count": 46,
+    "original_feature_count": 19,
+    "categorical_one_hot_columns_aggregated_to_source_feature": true,
+    "global_importance_aggregation": "mean absolute value of summed encoded SHAP contributions per original feature",
+    "individual_aggregation": "sum encoded SHAP contributions per original feature",
+    "top_original_features": [
+      {
+        "feature": "Contract",
+        "mean_absolute_shap_raw_output": 0.667627623983663,
+        "mean_signed_shap_raw_output": -0.0011581560983648584
+      },
+      {
+        "feature": "tenure",
+        "mean_absolute_shap_raw_output": 0.34561243555057314,
+        "mean_signed_shap_raw_output": -0.05104102314949502
+      },
+      {
+        "feature": "InternetService",
+        "mean_absolute_shap_raw_output": 0.23294850830871636,
+        "mean_signed_shap_raw_output": 0.01063349193580451
+      },
+      {
+        "feature": "OnlineSecurity",
+        "mean_absolute_shap_raw_output": 0.2279276739597693,
+        "mean_signed_shap_raw_output": -0.015823717391304677
+      },
+      {
+        "feature": "TotalCharges",
+        "mean_absolute_shap_raw_output": 0.20401944255836776,
+        "mean_signed_shap_raw_output": 0.007715175994620648
+      },
+      {
+        "feature": "TechSupport",
+        "mean_absolute_shap_raw_output": 0.1768395965675637,
+        "mean_signed_shap_raw_output": 0.015823537657670673
+      },
+      {
+        "feature": "PaymentMethod",
+        "mean_absolute_shap_raw_output": 0.13793901958005972,
+        "mean_signed_shap_raw_output": 0.018776711742919873
+      },
+      {
+        "feature": "MonthlyCharges",
+        "mean_absolute_shap_raw_output": 0.1373736037158128,
+        "mean_signed_shap_raw_output": -0.0027779486515279892
+      },
+      {
+        "feature": "MultipleLines",
+        "mean_absolute_shap_raw_output": 0.13679366348685695,
+        "mean_signed_shap_raw_output": 0.0022096232386678506
+      },
+      {
+        "feature": "PaperlessBilling",
+        "mean_absolute_shap_raw_output": 0.10676043242353947,
+        "mean_signed_shap_raw_output": 0.026624924079189084
+      }
+    ]
+  },
+  "additivity_check": {
+    "method": "compare base value plus summed SHAP values to fitted classifier decision_function",
+    "max_absolute_error_global_sample": 3.806072212952927e-08,
+    "max_absolute_error_individuals": 9.400211276044956e-09
+  },
+  "outputs": {
+    "summary_plot": "reports\\figures\\shap\\shap_summary.png",
+    "bar_plot_transformed_features": "reports\\figures\\shap\\shap_bar_transformed_features.png",
+    "bar_plot_original_features": "reports\\figures\\shap\\shap_global_importance_by_original_feature.png",
+    "global_feature_importance_csv": "reports\\shap\\global_feature_importance.csv",
+    "transformed_feature_importance_csv": "reports\\shap\\transformed_feature_importance.csv",
+    "individual_explanations_csv": "reports\\shap\\individual_explanations.csv"
+  },
+  "limitations": [
+    "SHAP describes this fitted model's behavior and does not establish causal churn reasons.",
+    "TreeExplainer contributions are on the classifier's raw log-odds output scale, not churn probabilities.",
+    "Global plots use a reproducible sample of held-out test rows and a training-only background sample.",
+    "One-hot encoded contributions are summed by original feature for individual explanations; encoded-level results are also saved.",
+    "Explanations depend on the chosen model, preprocessing, background distribution, and this static sample."
+  ]
+}
